@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aura Meter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <header>
+      <h1>Aura Meter</h1>
+      <p class="tagline">Describe something you did. Receive your aura reading.</p>
+    </header>
+
+    <label for="deed" class="visually-hidden">What did you do?</label>
+    <textarea
+      id="deed"
+      rows="3"
+      placeholder="e.g. Someone waved and I waved back. They weren't waving at me."
+      maxlength="400"></textarea>
+
+    <div class="controls">
+      <button id="measure" type="button">Measure my aura</button>
+      <button id="surprise" type="button" class="ghost">Surprise me</button>
+    </div>
+
+    <section id="result" class="result hidden" aria-live="polite">
+      <div class="gauge">
+        <div id="fill" class="gauge-fill"></div>
+        <div id="needle" class="gauge-needle"></div>
+      </div>
+      <div class="readout">
+        <span id="score" class="score">0</span>
+        <span class="unit">aura</span>
+      </div>
+      <div id="tier" class="tier">Neutral</div>
+      <p id="tierBlurb" class="tier-blurb"></p>
+      <p id="verdict" class="verdict"></p>
+      <ul id="signals" class="signals"></ul>
+    </section>
+  </main>
+
+  <script src="aura.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
